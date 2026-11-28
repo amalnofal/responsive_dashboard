@@ -35,28 +35,37 @@ class AllExpensesItem extends StatelessWidget {
           ),
 
           SizedBox(height: 24),
-          Text(
-            itemModel.title,
-            style: isSelected
-                ? AppStyles.styleSemiBold16(context)
-                      .copyWith(color: Colors.white)
-                : AppStyles.styleSemiBold16(context),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              itemModel.title,
+              style: isSelected
+                  ? AppStyles.styleSemiBold16(context)
+                        .copyWith(color: Colors.white)
+                  : AppStyles.styleSemiBold16(context),
+            ),
           ),
           SizedBox(height: 8),
-          Text(
-            itemModel.date,
-            style: isSelected
-                ? AppStyles.styleRegular14(context)
-                      .copyWith(color: Color(0xffFAFAFA))
-                : AppStyles.styleRegular14(context),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              itemModel.date,
+              style: isSelected
+                  ? AppStyles.styleRegular14(context)
+                        .copyWith(color: Color(0xffFAFAFA))
+                  : AppStyles.styleRegular14(context),
+            ),
           ),
           SizedBox(height: 16),
-          Text(
-            r"$" + itemModel.balance.toString(),
-            style: isSelected
-                ? AppStyles.styleSemiBold24(context)
-                      .copyWith(color: Colors.white)
-                : AppStyles.styleSemiBold24(context),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              r"$" + itemModel.balance.toString(),
+              style: isSelected
+                  ? AppStyles.styleSemiBold24(context)
+                        .copyWith(color: Colors.white)
+                  : AppStyles.styleSemiBold24(context),
+            ),
           ),
         ],
       ),

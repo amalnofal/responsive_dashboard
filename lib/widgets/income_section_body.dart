@@ -20,7 +20,7 @@ class IncomeSectionBody extends StatelessWidget {
         : Row(
             children: [
               Expanded(child: IncomeChart()),
-              SizedBox(width: 40),
+              SizedBox(width: 24),
               Expanded(child: IncomeDetails()),
             ],
           );

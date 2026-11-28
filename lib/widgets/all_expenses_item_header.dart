@@ -14,22 +14,30 @@ class AllExpensesItemHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        CircleAvatar(
-          backgroundColor: iconBackground ?? Color(0xffFAFAFA),
-          child: Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: SvgPicture.asset(
-              icon,
-              colorFilter: ColorFilter.mode(
-                iconColor ?? Color(0xff4EB7F2),
-                BlendMode.srcIn,
+        Flexible(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 60),
+            child: CircleAvatar(
+              backgroundColor: iconBackground ?? const Color(0xffFAFAFA),
+              child: Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: SvgPicture.asset(
+                  icon,
+                  colorFilter: ColorFilter.mode(
+                    iconColor ?? const Color(0xff4EB7F2),
+                    BlendMode.srcIn,
+                  ),
+                ),
               ),
             ),
           ),
         ),
-        Spacer(),
-        Icon(Icons.arrow_forward_ios, color: iconColor ?? Color(0xff064061)),
+        Icon(
+          Icons.arrow_forward_ios,
+          color: iconColor ?? const Color(0xff064061),
+        ),
       ],
     );
   }
