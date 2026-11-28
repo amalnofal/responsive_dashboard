@@ -1,9 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:responsive_dashboard/widgets/custom_button.dart';
 import 'package:responsive_dashboard/widgets/custom_container.dart';
-import 'package:responsive_dashboard/widgets/income_chart.dart';
-import 'package:responsive_dashboard/widgets/income_details.dart';
 import 'package:responsive_dashboard/widgets/income_header.dart';
+import 'package:responsive_dashboard/widgets/income_section_body.dart';
 
 class IncomeSection extends StatelessWidget {
   const new({super.key});
@@ -15,13 +14,7 @@ class IncomeSection extends StatelessWidget {
         children: [
           IncomeHeader(),
           SizedBox(height: 16),
-          Row(
-            children: [
-              Expanded(child: IncomeChart()),
-              SizedBox(width: 40),
-              Expanded(child: IncomeDetails()),
-            ],
-          ),
+          IncomeSectionBody(),
           Divider(height: 48, color: Color(0xffF1F1F1)),
           CustomButton(
             text: "See detail",

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:responsive_dashboard/utils/size_config.dart';
 
 abstract class AppStyles {
   static TextStyle styleRegular16(BuildContext context) {
@@ -103,11 +104,11 @@ double getResponsiveFontSize(BuildContext context, {required double fontSize}) {
 
 double getScaleFactor(BuildContext context) {
   double width = MediaQuery.sizeOf(context).width;
-  if (width < 600) {
-    return width / 400;
-  } else if (width < 900) {
-    return width / 900;
-  } else {
+  if (width < SizeConfig.tablet) {
+    return width / 550;
+  } else if (width < SizeConfig.desktop) {
     return width / 1000;
+  } else {
+    return width / 1920;
   }
 }

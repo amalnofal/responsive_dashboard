@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:responsive_dashboard/utils/size_config.dart';
 import 'package:responsive_dashboard/widgets/adaptive_layout_widget.dart';
 import 'package:responsive_dashboard/widgets/custom_drawer.dart';
 import 'package:responsive_dashboard/widgets/dashboard_desktop_layout.dart';
@@ -17,9 +18,12 @@ class _DashboardViewState extends State<DashboardView> {
 
   @override
   Widget build(BuildContext context) {
+    // SizeConfig.init(context);
+    double width = MediaQuery.sizeOf(context).width;
+
     return Scaffold(
       key: scaffoldKey,
-      appBar: MediaQuery.sizeOf(context).width < 800
+      appBar: width < SizeConfig.tablet
           ? AppBar(
               elevation: 0,
               backgroundColor: Color(0xffFAFAFA),
@@ -31,7 +35,7 @@ class _DashboardViewState extends State<DashboardView> {
               ),
             )
           : null,
-      drawer: MediaQuery.sizeOf(context).width < 800 ? CustomDrawer() : null,
+      drawer: width < SizeConfig.tablet ? CustomDrawer() : null,
       backgroundColor: const Color(0xffF7F9FA),
       body: AdaptiveLayout(
         mobileLayout: (context) => const DashboardMobileLayout(),

@@ -11,7 +11,7 @@ class MyCard extends StatelessWidget {
     return AspectRatio(
       aspectRatio: 420 / 215,
       child: Container(
-        padding: EdgeInsets.all(24),
+        padding: EdgeInsets.only(right: 12),
         decoration: BoxDecoration(
           image: DecorationImage(image: AssetImage(Assets.iconsCardBackground)),
           color: Color(0xff4EB7F2),
@@ -43,6 +43,7 @@ class MyCard extends StatelessWidget {
               style: AppStyles.styleRegular16(context)
                   .copyWith(color: Colors.white),
             ),
+            const Flexible(child: SizedBox(height: 24)),
           ],
         ),
       ),

@@ -10,7 +10,14 @@ class ActiveDrawerItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: SvgPicture.asset(drawerItemModel.icon),
-      title: Text(drawerItemModel.title, style: AppStyles.styleBold16(context)),
+      title: FittedBox(
+        fit: BoxFit.scaleDown,
+        alignment: AlignmentDirectional.centerStart,
+        child: Text(
+          drawerItemModel.title,
+          style: AppStyles.styleBold16(context),
+        ),
+      ),
       trailing: Container(color: Color(0xff4EB7F2), width: 3.5),
     );
   }
