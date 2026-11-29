@@ -6,22 +6,22 @@ A fully responsive finance dashboard built with **Flutter**. A single codebase a
 
 ### Desktop
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/63b096db-821d-47c2-a03b-5296a7f7d239" alt="Desktop dashboard" width="48%" />
-  <img src="https://github.com/user-attachments/assets/51d3ff60-81d2-4baa-abbe-7aca2e80ce18" alt="Desktop dashboard scrolled" width="48%" />
+  <img src="https://github.com/user-attachments/assets/4fef9f65-250c-436e-bc9a-500ae06eb667" alt="Desktop dashboard" width="48%" />
+  <img src="https://github.com/user-attachments/assets/3e14ca5c-80bc-4ff0-912c-c5bf76c86767" alt="Desktop dashboard scrolled" width="48%" />
 </p>
 
 ### Tablet
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6a4b8982-e856-4cf4-b8ab-b1e0252e9d77" alt="Tablet dashboard" width="30%" />
-  <img src="https://github.com/user-attachments/assets/dcfc1758-f4b4-4d02-9cc6-ce20150312c3" alt="Tablet dashboard scrolled" width="30%" />
+  <img src="https://github.com/user-attachments/assets/bceefe33-67a7-4bd4-92d0-077530147c6a" alt="Tablet dashboard" width="30%" />
+  <img src="https://github.com/user-attachments/assets/e4480799-24f0-4b7b-bd40-344a2059e41b" alt="Tablet dashboard scrolled" width="30%" />
 </p>
 
 ### Mobile
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a98d285d-8071-4f05-9c90-ae7f27cf9a32" alt="Mobile dashboard" width="23%" />
-  <img src="https://github.com/user-attachments/assets/69e8aeba-0517-4b56-ad72-783f7a35bebb" alt="Mobile drawer" width="23%" />
-  <img src="https://github.com/user-attachments/assets/baef0f9d-4879-4383-9cab-ced7f79b8514" alt="Mobile my card" width="23%" />
-  <img src="https://github.com/user-attachments/assets/6629f8e5-ebd6-4056-9112-a908b63e2549" alt="Mobile income chart" width="23%" />
+  <img src="https://github.com/user-attachments/assets/011f544e-fb67-4b4f-accc-a5ab8aa478a2" alt="Mobile dashboard" width="23%" />
+  <img src="https://github.com/user-attachments/assets/882fefc1-3e9b-49db-ac9d-a2c642f44851" alt="Mobile drawer" width="23%" />
+  <img src="https://github.com/user-attachments/assets/d32d534e-485b-44b1-9d58-35227a3c218e" alt="Mobile my card" width="23%" />
+  <img  src="https://github.com/user-attachments/assets/e2d62043-54b0-40bd-b8f9-b01a7bdc7408" alt="Mobile income chart" width="23%" />
 </p>
 
 ## Features
